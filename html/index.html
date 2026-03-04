@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Catálogo Web</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Catálogo de Productos</h1>
+        <input type="text" id="buscador" placeholder="Buscar producto...">
+        <div class="kpis">
+            <span>Total: <strong id="total"></strong></span>
+            <span>Filtrados: <strong id="filtrados"></strong></span>
+        </div>
+    </header>
+
+    <main>
+        <div class="botones">
+            <button onclick="mostrarTodos()">Mostrar Todos</button>
+            <button onclick="ordenarPorPrecio()">Ordenar por Precio</button>
+        </div>
+
+        <div id="catalogo" class="grid"></div>
+    </main>
+
+    <script src="../js/var.js"></script>
+</body>
+</html>
